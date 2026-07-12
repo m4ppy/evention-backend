@@ -18,6 +18,8 @@ domain rules about Ticket domain.
 
 ### "ticket cannot be created by non-project-member" ✅
 
+### "ticket cannot allow unauthorized member to edit ticket"
+
 ---
 
 ## Project Scope
